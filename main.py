@@ -1,4 +1,4 @@
-"""One-line pitch tagline entry: write the final line to disk."""
+"""One-line pitch tagline entry, final wording: write the line to disk."""
 
 import os
 
